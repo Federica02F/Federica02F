@@ -51,5 +51,5 @@
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&quoteColor=1d3557&authorColor=457b9d&backgroundColor=f1faee&symbolColor=1d3557&border=true&quote=La%20comicit%C3%A0%20%C3%A8%20la%20maschera%20pi%C3%B9%20onesta%20che%20esista.&author=Anna%20Marchesini💫%20" Quote"/>
 <!-- QUOTE-END -->
 <br>
-<img src="https://scannables.scdn.co/uri/plain/jpeg/602630/white/640/spotify:track:6MSBy2FHPHwM9n2QhrhpuS" alt="Spotify" height=80/>
+<img src="https://scannables.scdn.co/uri/plain/jpeg/5C5066/white/640/spotify:track:5v5p9VZEWZmcKC2cPlq4rl" alt="Spotify" height=80/>
 </div>
